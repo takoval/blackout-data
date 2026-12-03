@@ -12,6 +12,7 @@ https://<owner>.github.io/blackout-data/privacy/             # політика 
 [uapowerguardkit/outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) (MIT) і
 [yaroslav2901/OE_OUTAGE_DATA](https://github.com/yaroslav2901/OE_OUTAGE_DATA).
 Неофіційні дані: актуальний графік — на сайті вашого обленерго.
+Помилки в даних обленерго (OE_OUTAGE_DATA): https://t.me/OUTAGE_CHAT.
 
 Код у `src/schedule/` і `scripts/mirror/` згенеровано з репозиторію програми (`scripts/mirror/export.sh`),
 не редагуйте його тут — змініть у програмі й експортуйте заново.

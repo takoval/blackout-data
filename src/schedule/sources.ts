@@ -14,6 +14,8 @@ export interface CommunityRepo {
   /** Для «Про програму». */
   url: string;
   license: string;
+  /** Куди повідомляти про невірні дані (показуємо під графіком і в «Про програму»). */
+  feedbackUrl: string;
 }
 
 export const COMMUNITY_REPOS: Record<CommunityFormat, CommunityRepo> = {
@@ -25,8 +27,10 @@ export const COMMUNITY_REPOS: Record<CommunityFormat, CommunityRepo> = {
     dir: 'data',
     url: 'https://github.com/uapowerguardkit/outage-data-ua',
     license: 'MIT',
+    feedbackUrl: 'https://github.com/uapowerguardkit/outage-data-ua/issues',
   },
-  // Ліцензія не вказана — перед релізом потрібен дозвіл автора (SPEC §9).
+  // Ліцензії немає. Автор дозволяє використання за умови посилання на чат для повідомлень про помилки
+  // парсерів (відповіді в issues #5 і #6, 2026-11-21) — для нас дозвіл ще треба отримати (docs/RELEASE.md).
   oe: {
     owner: 'yaroslav2901',
     repo: 'OE_OUTAGE_DATA',
@@ -34,6 +38,7 @@ export const COMMUNITY_REPOS: Record<CommunityFormat, CommunityRepo> = {
     dir: 'data',
     url: 'https://github.com/yaroslav2901/OE_OUTAGE_DATA',
     license: '—',
+    feedbackUrl: 'https://t.me/OUTAGE_CHAT',
   },
 };
 

@@ -1,4 +1,4 @@
-import { formatTime, MINUTES_PER_DAY, parseTime } from './time';
+import { formatTime, parseTime } from './time';
 import type { OutageSlot, SlotType } from './types';
 
 /** Стан пів години: світло є / немає / можливо немає. */
@@ -40,5 +40,3 @@ export function outageMinutes(slots: readonly OutageSlot[], type: SlotType = 'of
     .filter((s) => s.type === type)
     .reduce((sum, s) => sum + Math.max(0, parseTime(s.end) - parseTime(s.start)), 0);
 }
-
-export { MINUTES_PER_DAY };

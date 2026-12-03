@@ -1,0 +1,47 @@
+# Дзеркало графіків відключень для програми «Блекаут» (SPEC §2.2).
+# Кожні 15 хв: тягне спільнотні JSON, нормалізує й публікує на GitHub Pages.
+# Cron у GitHub Actions може запізнюватися на 5–15 хв — для графіків це прийнятно.
+name: mirror
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Build mirror
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./scripts/mirror/register.mjs scripts/mirror/build.ts public
+      - name: Static pages (privacy policy)
+        run: cp -R site/. public/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

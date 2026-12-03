@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Блекаут — підтримка</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1A1B1E; --bg: #F6F5F2; --muted: #5C5E66; --accent: #A85A00; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #ECEAE4; --bg: #0F1012; --muted: #A3A5AD; --accent: #FFB547; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  p, li { margin: 0 0 10px; }
+  .muted { color: var(--muted); font-size: 15px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>«Блекаут»: підтримка</h1>
+  <p class="muted">Графік відключень для вашої черги, калькулятор зарядної станції й нагадування. iOS і Android.</p>
+
+  <h2>Помилка в програмі чи ідея</h2>
+  <p>Напишіть у <a href="https://github.com/takoval/blackout-data/issues">issues на GitHub</a>: що сталося, модель телефона, версія програми (вона є в розділі «Про програму»).</p>
+
+  <h2>Графік не збігається з обленерго</h2>
+  <p>Програма показує неофіційні дані зі спільнотних відкритих джерел. Звіряйтеся з сайтом свого обленерго. Про помилки в даних повідомляйте авторам джерел:</p>
+  <ul>
+    <li>ДТЕК (Київ, Київщина, Дніпропетровщина, Одещина): <a href="https://github.com/uapowerguardkit/outage-data-ua/issues">outage-data-ua</a>.</li>
+    <li>Інші області: чат <a href="https://t.me/OUTAGE_CHAT">t.me/OUTAGE_CHAT</a>.</li>
+  </ul>
+  <p>Посилання «Повідомити авторам даних» є й під графіком у програмі.</p>
+
+  <h2>Нагадування не приходять</h2>
+  <ul>
+    <li>Дозвольте сповіщення для «Блекаут» у налаштуваннях телефона.</li>
+    <li>Android 12 і новіші: у «Параметрах» програми натисніть «Дозволити точні нагадування», інакше система може показати нагадування із запізненням.</li>
+    <li>Перевірте кнопкою «Тестове сповіщення» в налаштуваннях програми.</li>
+  </ul>
+
+  <h2>Конфіденційність</h2>
+  <p>Програма не збирає жодних даних. Докладно: <a href="../privacy/">політика конфіденційності</a>.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GenReady: support</title>
+<link rel="icon" href="../icon.png">
+<style>
+  :root { color-scheme: light dark; --bg: #f6f5f2; --fg: #1f1d1a; --muted: #6b665d; --link: #b4460a; --line: #e3ddd2; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111; --fg: #ece8df; --muted: #a39d92; --link: #ff9f4a; --line: #34353d; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  .top { display: flex; gap: 16px; align-items: center; margin-bottom: 16px; }
+  .top img { width: 72px; height: 72px; border-radius: 16px; }
+  h1 { font-size: 1.7rem; margin: 0; }
+  h2 { font-size: 1.15rem; margin: 28px 0 6px; }
+  p.sub { color: var(--muted); margin: 4px 0 0; }
+  .lang { display: flex; gap: 8px; margin: 0 0 20px; }
+  .lang button { background: none; border: 1px solid var(--line); color: var(--fg); border-radius: 8px; padding: 4px 10px; font: inherit; font-size: .9rem; cursor: pointer; }
+  .lang button[aria-pressed="true"] { border-color: var(--link); color: var(--link); }
+  section[hidden] { display: none; }
+  footer { color: var(--muted); font-size: .9rem; margin-top: 32px; }
+  a { color: var(--link); }
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><img src="../icon.png" alt=""><div><h1>GenReady</h1><p class="sub">by <a href="https://takoval.github.io/">Taras Karabas</a></p></div></div>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-l="en">English</button><button data-l="uk">Українська</button><button data-l="es">Español</button>
+  </div>
+  <section lang="en">
+  <p>A service log for home generators: run hours with a one-tap timer, maintenance reminders, refuels and a fuel-left estimate, and “What can I power?”. Works offline, no account.</p>
+  <h2>Help and feedback</h2>
+  <p>Found a bug or have an idea? Write to <a href="mailto:dupidupu3@gmail.com">dupidupu3@gmail.com</a> with your phone model and what happened. In the app: More → About → Send feedback.</p>
+  <h2>Your data</h2>
+  <p>Everything stays on your phone. To move to a new phone, use More → Backup and restore: export a file, then restore it on the new phone.</p>
+  <h2>Purchases</h2>
+  <p>Bought GenReady Pro and do not see it on a new phone? Open GenReady Pro or Settings and tap “Restore purchases” with the same Apple ID or Google account. A subscription is managed or cancelled in your App Store or Google Play account settings.</p>
+  <h2>Safety</h2>
+  <p>Never run a generator indoors, in a garage or near windows: exhaust contains carbon monoxide. The app's tips are general information, not professional advice; follow your generator's manual.</p>
+  </section>
+  <section lang="uk" hidden>
+  <p>Журнал обслуговування домашнього генератора: мотогодини з таймером в один дотик, нагадування про ТО, заправки й залишок пального, «Що можна підключити?». Працює офлайн, без облікового запису.</p>
+  <h2>Допомога й відгуки</h2>
+  <p>Знайшли помилку чи маєте ідею? Напишіть на <a href="mailto:dupidupu3@gmail.com">dupidupu3@gmail.com</a>, вкажіть модель телефона й що сталося. У застосунку: Ще → Про застосунок → Надіслати відгук.</p>
+  <h2>Ваші дані</h2>
+  <p>Усе зберігається на телефоні. Щоб перейти на новий телефон, скористайтеся Ще → Резервна копія: експортуйте файл і відновіть його на новому телефоні.</p>
+  <h2>Покупки</h2>
+  <p>Купили GenReady Pro, а на новому телефоні його немає? Відкрийте GenReady Pro чи Налаштування й натисніть «Відновити покупки» з тим самим Apple ID чи обліковим записом Google. Підпискою керують або скасовують її в налаштуваннях облікового запису App Store чи Google Play.</p>
+  <h2>Безпека</h2>
+  <p>Ніколи не запускайте генератор у приміщенні, гаражі чи біля вікон: вихлоп містить чадний газ. Поради в застосунку — загальна інформація, а не професійна консультація; дотримуйтеся інструкції до свого генератора.</p>
+  </section>
+  <section lang="es" hidden>
+  <p>Bitácora de servicio para tu generador (planta de luz): horas de uso con temporizador de un toque, recordatorios de mantenimiento, recargas y combustible restante, y «¿Qué puedo conectar?». Funciona sin conexión y sin cuenta.</p>
+  <h2>Ayuda y comentarios</h2>
+  <p>¿Encontraste un error o tienes una idea? Escribe a <a href="mailto:dupidupu3@gmail.com">dupidupu3@gmail.com</a> con el modelo de tu teléfono y lo que pasó. En la app: Más → Acerca de → Enviar comentarios.</p>
+  <h2>Tus datos</h2>
+  <p>Todo se queda en tu teléfono. Para pasar a un teléfono nuevo, usa Más → Respaldo y restauración: exporta un archivo y restáuralo en el teléfono nuevo.</p>
+  <h2>Compras</h2>
+  <p>¿Compraste GenReady Pro y no aparece en un teléfono nuevo? Abre GenReady Pro o Ajustes y toca «Restaurar compras» con el mismo Apple ID o cuenta de Google. La suscripción se administra o cancela en la configuración de tu cuenta del App Store o Google Play.</p>
+  <h2>Seguridad</h2>
+  <p>Nunca uses un generador en interiores, en una cochera o cerca de ventanas: el escape contiene monóxido de carbono. Los consejos de la app son información general, no asesoría profesional; sigue el manual de tu generador.</p>
+  </section>
+  <footer><p><a href="../support/">Support</a> · <a href="../privacy/">Privacy policy</a> · <a href="https://takoval.github.io/">All apps</a></p></footer>
+</main>
+<script>
+  const langs = ['en', 'uk', 'es'];
+  const pick = (l) => {
+    document.querySelectorAll('section[lang]').forEach((s) => (s.hidden = s.lang !== l));
+    document.querySelectorAll('.lang button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.l === l)));
+    document.documentElement.lang = l;
+  };
+  document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => pick(b.dataset.l)));
+  const want = (new URLSearchParams(location.search).get('lang') || navigator.language || 'en').slice(0, 2);
+  pick(langs.includes(want) ? want : 'en');
+</script>
+</body>
+</html>
